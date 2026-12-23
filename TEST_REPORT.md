@@ -87,3 +87,8 @@ The browser reported eight local English speech voices. Voice availability alone
 The clean-install staging smoke passed all 14 Edge tests before the Research section reorder. On the exact reordered release build, Edge 159.0.4402.78 rendered the new challenge first and the same-scan regression comparison second. Both local public benchmark URLs served byte-identical JSON artifacts with the expected media type. The first full-suite attempt on the reordered build hit the local web server startup timeout and was retried with a longer isolated startup deadline.
 
 WebKit 27.2 passed a clean-context smoke check of the bundled demo through local OCR to the reconstructed document on the reordered release build.
+An earlier exact-build attempt hit staging timeouts. The retained isolated retry result recorded a pass with no failed test IDs.
+
+## Standalone repository rerun
+
+The clean lockfile install, TypeScript/Vite production build, and all 11 unit tests passed from `paperpath-release`. The exact 14-case Edge command started and the completeness workflow and desktop workspace checks passed. The 200% desktop reader check timed out waiting for analysis while the UI reported Preparing page. No full passing result is recorded for this rerun. The recovered 174-second demo matched the original file and decoded without errors. Both downloadable benchmark files and the hosting header policy matched the production build.

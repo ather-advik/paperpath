@@ -23,8 +23,14 @@ The official deadline is December 27, 2026 at noon EST, equivalent to 10:30 p.m.
 
 ## Local release package
 
-The dedicated local repository is the sibling paperpath-release directory. The source candidate is commit 3871b2d. The production build and 11 unit tests passed on clean staging. All 14 Edge integration checks passed before the Research reorder. The reordered candidate passed the separate Edge artifact and Research checks and WebKit OCR smoke. The exact-build full suite encountered staging timeouts, so its completion is not claimed. [Test record](TEST_REPORT.md)
+This standalone repository is the release source for GitHub and Vercel. The source candidate is commit 3871b2d. The production build and 11 unit tests passed on clean staging. All 14 Edge integration checks passed before the Research reorder. The reordered candidate passed the separate Edge artifact and Research checks and WebKit OCR smoke. The earlier exact-build run hit staging timeouts. Its retained retry result reports a pass with no failed test IDs. The dedicated repository rerun is tracked in the test report. [Test record](TEST_REPORT.md)
 
 The local screen-recorded demo is 174 seconds, 1440 × 1000 H.264 with AAC narration. FFmpeg decoded the file without errors. English captions are burned in and supplied separately. The recording uses an offline synthesized Windows voice for the voiceover. [Demo](release-media/PaperPath-demo.mp4) · [Captions](release-media/PaperPath-demo.en.srt) · [Artwork and production notes](release-media/README.md)
 
 Free Vercel deployment and an unlisted YouTube upload are authorized. Provider authentication and the intended YouTube channel still need confirmation, and no live links have been verified. The event asks for a public demo video. YouTube permits signed-out viewing of unlisted videos by direct link, while ForgeHacks does not expressly confirm that visibility setting. [Event requirements](https://forgehacks-december-2026.devpost.com/#requirements) · [YouTube visibility](https://support.google.com/youtube/answer/157177)
+
+## Standalone repository reconciliation
+
+The demo was recovered from the project archive, matched the original MP4 byte for byte, and was decoded again. The video and README fixes are committed as `cdfb26d`. Local Markdown links were checked. The latest clean install, build and all 11 unit tests passed. The exact Edge rerun encountered an analysis timeout, so the earlier isolated pass and the present timeout remain separate entries in the test record.
+
+GitHub publication awaits the project license decision. The browser connection could not inspect a signed-in YouTube channel. The Vercel CLI could not reach an authenticated session. No live URL or upload has been verified.
