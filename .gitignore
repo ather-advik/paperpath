@@ -9,3 +9,4 @@ __pycache__/
 .ml-venv/
 test-results-challenge/
 test-results-competition-diagnostics/
+.vercel/

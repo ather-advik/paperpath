@@ -74,3 +74,16 @@ The browser reported eight local English speech voices. Voice availability alone
 - Independent Edge 159 verification exercised keyboard source selection and human confirmation of a nearby suggestion at 768px. The review and 200% reader fit at 393px. Scoped axe WCAG A/AA checks in those states reported zero violations. WebKit completed an OCR and rendered-workspace smoke test.
 - Nine final screenshots are in `evidence/competition/`. The desktop, tablet, 200% mobile reader and research lab were visually inspected.
 - Audible speech, actual screen-reader operation, physical mobile hardware, consenting end-user sessions and production hosting remain pending. The browser reported local voices and automated tests exercised speech controls. No claim is made about audible output.
+
+## Release candidate verification
+
+- On Windows and Node 22.15.0, a fresh isolated installation via `npm ci --offline` installed 124 packages from the lockfile. All 11 unit tests passed, including historical, audited, and competition Python-to-browser parity fixtures.
+- TypeScript and Vite built the release candidate with the fresh challenge displayed first. The staged runtime source, benchmark inputs, scripts, and tests matched the repository files by checksum.
+- The Vercel response-header map matched the generated `_headers` manifest. The Vercel service-worker rule requested revalidation. The generated runtime cache allowlist included only bundled or static runtime assets. Five competition research artifacts in the build matched their source bytes.
+- The npm audit endpoint reported zero npm advisories. The known research-only Pillow advisory is documented in [SECURITY.md](SECURITY.md).
+- Verified benchmark totals from the frozen artifacts were 105 correct, 2 incorrect and 55 missed expected relationships on the 30-scan regression set, and 32 correct, 2 incorrect and 27 missed expected relationships on the separate 12-scan challenge. The 30-scan entity macro F1 fell from 72.49% to 66.36%.
+- No remote host was verified during local release verification. Public HTTPS, production host response headers and cache behavior remain pending. Actual screen-reader, audible in-app narration and physical-device checks also remain pending.
+
+The clean-install staging smoke passed all 14 Edge tests before the Research section reorder. On the exact reordered release build, Edge 159.0.4402.78 rendered the new challenge first and the same-scan regression comparison second. Both local public benchmark URLs served byte-identical JSON artifacts with the expected media type. The first full-suite attempt on the reordered build hit the local web server startup timeout and was retried with a longer isolated startup deadline.
+
+WebKit 27.2 passed a clean-context smoke check of the bundled demo through local OCR to the reconstructed document on the reordered release build.

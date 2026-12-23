@@ -1,0 +1,128 @@
+1
+00:00:01,000 --> 00:00:07,853
+A scan can show a form perfectly and still leave its
+text inaccessible to someone using a screen reader.
+
+2
+00:00:09,000 --> 00:00:16,745
+PaperPath is a browser-local prototype. It makes
+extracted information traceable, reviewable, and
+
+3
+00:00:16,745 --> 00:00:17,463
+readable.
+
+4
+00:00:20,000 --> 00:00:27,622
+I am opening a fictional neighborhood lending form.
+The browser runs actual OCR on the page, with no
+
+5
+00:00:27,622 --> 00:00:29,528
+upload to an OCR service.
+
+6
+00:00:31,000 --> 00:00:38,518
+OCR finds the words and their boxes. Two trained
+models classify regions and propose links between
+
+7
+00:00:38,518 --> 00:00:39,976
+labels and answers.
+
+8
+00:00:42,000 --> 00:00:48,934
+The reader presents the reconstructed form as
+structured text. Selecting a field shows where the
+
+9
+00:00:48,934 --> 00:00:50,090
+words came from.
+
+10
+00:00:51,000 --> 00:00:57,586
+I can increase the reader to two hundred percent, or
+use keyboard controls to navigate the original page
+
+11
+00:00:57,586 --> 00:00:59,042
+and the reconstruction.
+
+12
+00:01:08,000 --> 00:01:15,221
+Completeness review shows the state of this
+extraction. It lists tentative links, unlinked values,
+
+13
+00:01:15,221 --> 00:01:18,242
+and labels that have no extracted answer.
+
+14
+00:01:21,000 --> 00:01:28,067
+The return locker is blank on this fictional page. A
+missing association is a cue to check the source.
+
+15
+00:01:30,000 --> 00:01:37,491
+The system has treated the words Fictional example as
+an unlinked value. I can inspect the original text and
+
+16
+00:01:37,491 --> 00:01:39,572
+change its role to Other text.
+
+17
+00:01:43,000 --> 00:01:50,033
+After I save, the role changes, and the original text
+and source region stay in the evidence graph.
+
+18
+00:01:52,000 --> 00:01:59,479
+The JSON export preserves both role types for the
+correction. A reviewer can also add a region that OCR
+
+19
+00:01:59,479 --> 00:02:00,568
+did not detect.
+
+20
+00:02:01,000 --> 00:02:08,819
+The research lab shows experiments separately. These
+are synthetic forms, and link results measure matching
+
+21
+00:02:08,819 --> 00:02:10,792
+endpoints and associations.
+
+22
+00:02:13,000 --> 00:02:20,387
+On twelve new synthetic scans, the model accepted
+thirty-two correct and two incorrect links. Twenty-
+
+23
+00:02:20,387 --> 00:02:22,800
+seven expected links were missed.
+
+24
+00:02:23,000 --> 00:02:28,684
+That is ninety-four percent precision and fifty-four
+percent recall on this small set.
+
+25
+00:02:31,000 --> 00:02:36,550
+Automated tests verified offline image processing
+after the runtime was warmed.
+
+26
+00:02:37,000 --> 00:02:44,798
+The prototype is designed for one-page English forms.
+Real-document and manual accessibility validation
+
+27
+00:02:44,798 --> 00:02:45,782
+still remain.
+
+28
+00:02:46,000 --> 00:02:51,654
+PaperPath lets people read, check, and correct a scan
+with its source in view.
