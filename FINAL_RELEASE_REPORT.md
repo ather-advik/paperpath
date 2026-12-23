@@ -31,6 +31,6 @@ Free Vercel deployment and an unlisted YouTube upload are authorized. Provider a
 
 ## Standalone repository reconciliation
 
-The demo was recovered from the project archive, matched the original MP4 byte for byte, and was decoded again. The video and README fixes are committed as `cdfb26d`. Local Markdown links were checked. The latest clean install, build and all 11 unit tests passed. The exact Edge rerun encountered an analysis timeout, so the earlier isolated pass and the present timeout remain separate entries in the test record.
+The demo was recovered from the project archive, matched the original MP4 byte for byte, and was decoded again. The video and README fixes are committed as `cdfb26d`. Local Markdown links were checked. The latest clean install, build and all 11 unit tests passed. The first exact Edge run passed 12 of 14 checks. Both timed-out checks passed immediately when rerun unchanged. The test report preserves both runs.
 
 GitHub publication awaits the project license decision. The browser connection could not inspect a signed-in YouTube channel. The Vercel CLI could not reach an authenticated session. No live URL or upload has been verified.
