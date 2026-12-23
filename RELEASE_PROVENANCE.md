@@ -19,7 +19,7 @@
 
 ## Observed development history
 
-The session records show the user providing the concept, requirements, acceptance criteria and feedback. The coordinated coding agents then implemented the initial browser app, OCR, synthetic fixtures and models, audited failure modes, and added the competition completeness review. The independent verification workstream checked keyboard focus and the staged suggestion interaction, challenged the benchmark interpretation, and verified the revised UI in Edge. The final model was selected on development data before the independent challenge was evaluated. [AI assistance](AI_ASSISTANCE.md) · [Development state](DEVELOPMENT_STATE.md) · [Benchmark comparison](BENCHMARK_COMPARISON.md) · [Verification](TEST_REPORT.md)
+The session records show the user providing the concept, requirements, acceptance criteria and feedback. The coordinated coding agents then implemented the initial browser app, OCR, synthetic fixtures and models, audited failure modes, and added the competition completeness review. The independent verification workstream checked keyboard focus and the staged suggestion interaction, challenged the benchmark interpretation, and verified the revised UI in Edge. The final model was selected on development data before the independent challenge was evaluated. [AI assistance](AI_ASSISTANCE.md) · [Competition handoff](PROMPT_4_HANDOFF.md) · [Benchmark comparison](BENCHMARK_COMPARISON.md) · [Verification](TEST_REPORT.md)
 
 | Local artifact | Observed creation time in UTC |
 | --- | --- |

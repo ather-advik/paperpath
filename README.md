@@ -6,10 +6,9 @@ PaperPath turns a scanned completed form into a source-linked document you can n
 
 ## Run locally
 
-Install Node.js 22.13 or newer, then run these commands from the workspace root.
+Install Node.js 22.13 or newer, then run these commands from the PaperPath repository root.
 
 ```powershell
-Set-Location paperpath
 npm.cmd ci
 npm.cmd run dev
 ```
@@ -40,7 +39,7 @@ The [model card](MODEL_CARD.md) describes training, split design, and evidence. 
 
 Use **Review queue → Add missing region** if OCR missed source text. Enter the region in page pixels or pick two corners. Select a role and optional link, then save the manual transcription. The editor can remove manual regions and undo the latest addition or removal.
 
-The browser challenge, build verification, and remaining manual checks are linked from [the engineering handoff](PROMPT_3_HANDOFF.md).
+The browser challenge, build verification, and remaining manual checks are linked from [the audit report](AUDIT_REPORT.md).
 
 ## Competition build
 
@@ -52,4 +51,4 @@ Read the [competition handoff](PROMPT_4_HANDOFF.md) for the independently measur
 
 On the same 30 synthetic regression scans, the competition model achieved 98.13% accepted-link precision, 65.63% recall and 78.65% F1. Entity macro F1 declined from 72.49% to 66.36% compared with the audited model. On 12 separately authored synthetic scans, the competition model achieved 94.12% precision, 54.24% recall and 68.82% accepted-link F1. [Benchmark comparison](BENCHMARK_COMPARISON.md)
 
-See [static hosting configuration](RELEASE_DEPLOYMENT.md), [release provenance](RELEASE_PROVENANCE.md) and [submission status](SUBMISSION_CHECKLIST.md).
+See [static hosting configuration](RELEASE_DEPLOYMENT.md), [release provenance](RELEASE_PROVENANCE.md) and [submission status](SUBMISSION_CHECKLIST.md). See the [final release report](FINAL_RELEASE_REPORT.md) and [local demo](release-media/PaperPath-demo.mp4).
