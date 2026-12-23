@@ -1,0 +1,934 @@
+{
+  "schemaVersion": 1,
+  "run": "competition",
+  "fixtureSuite": "paperpath-competition-final-v1",
+  "synthetic": true,
+  "fixtureFamilies": 6,
+  "browser": "159.0.4402.78",
+  "platform": "win32",
+  "method": {
+    "entity": "Greedy one-to-one geometry match by descending union-box IoU, minimum 0.50. Wrong type is a false positive for predicted class and a false negative for expected class. Unmatched predictions and truth remain in denominators. Macro averages the four class rates.",
+    "relationship": "An exact relation requires correctly typed geometry-matched endpoints and a directed gold label-to-value pair. Accepted links exclude uncertain proposals. Duplicate predictions are false positives. All unsupported gold links count as false negatives.",
+    "ocr": "NFKC, lowercase and collapse whitespace. Compare OCR order to geometry-grouped gold. Sum edit counts and reference lengths across all documents. Layout ordering errors can contribute to WER and CER.",
+    "failedImports": "No predictions. All expected entities, links and characters remain in denominators. Portable benchmark wait limit 22 seconds per scan.",
+    "latency": "File selection to analysis-completed status or explicit error. Includes browser and OCR worker initialization. Excludes benchmark raster drawing and download.",
+    "provenance": "Independent fictional template families. Canvas generates pixel-only PNG/JPEG and expected regions from text metrics and applied rotation."
+  },
+  "aggregate": {
+    "documents": 12,
+    "successfulImports": 12,
+    "failedImports": 0,
+    "wordErrorRate": {
+      "edits": 32,
+      "total": 418,
+      "rate": 0.07655502392344497
+    },
+    "characterErrorRate": {
+      "edits": 85,
+      "total": 2745,
+      "rate": 0.030965391621129327
+    },
+    "entities": {
+      "micro": {
+        "tp": 110,
+        "fp": 63,
+        "fn": 45,
+        "precision": 0.6358381502890174,
+        "recall": 0.7096774193548387,
+        "f1": 0.6707317073170732
+      },
+      "byType": {
+        "header": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "label": {
+          "tp": 36,
+          "fp": 1,
+          "fn": 24,
+          "precision": 0.972972972972973,
+          "recall": 0.6,
+          "f1": 0.7422680412371134
+        },
+        "value": {
+          "tp": 58,
+          "fp": 58,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.9830508474576272,
+          "f1": 0.6628571428571428
+        },
+        "other": {
+          "tp": 4,
+          "fp": 4,
+          "fn": 20,
+          "precision": 0.5,
+          "recall": 0.16666666666666666,
+          "f1": 0.25
+        }
+      },
+      "macro": {
+        "precision": 0.7432432432432432,
+        "recall": 0.6874293785310734,
+        "f1": 0.6637812960235641
+      }
+    },
+    "acceptedLinks": {
+      "tp": 32,
+      "fp": 2,
+      "fn": 27,
+      "precision": 0.9411764705882353,
+      "recall": 0.5423728813559322,
+      "f1": 0.6881720430107527
+    },
+    "allLinks": {
+      "tp": 33,
+      "fp": 2,
+      "fn": 26,
+      "precision": 0.9428571428571428,
+      "recall": 0.559322033898305,
+      "f1": 0.7021276595744681
+    },
+    "latencyMs": {
+      "median": 1384,
+      "p95": 2065
+    }
+  },
+  "documents": [
+    {
+      "id": "final-1",
+      "style": "rows",
+      "scan": "skew",
+      "success": true,
+      "latencyMs": 1493,
+      "word": {
+        "edits": 2,
+        "total": 33
+      },
+      "character": {
+        "edits": 3,
+        "total": 218
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 4,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Call station [label]",
+          "predicted": "Call station [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Practice copy for the coordinator [other]",
+          "predicted": "Practice copy for the coordinator [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Survey volunteer → Dana Ash"
+        }
+      ]
+    },
+    {
+      "id": "final-2",
+      "style": "cards",
+      "scan": "low-resolution",
+      "success": true,
+      "latencyMs": 864,
+      "word": {
+        "edits": 7,
+        "total": 37
+      },
+      "character": {
+        "edits": 27,
+        "total": 249
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 6,
+          "fp": 5,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Field notes [label]",
+          "predicted": "Field notes [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Practice copy for the coordinator [other]",
+          "predicted": "Practice copy for the coordinator [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Field notes → Range card"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Field notes → Storage pouch"
+        }
+      ]
+    },
+    {
+      "id": "final-3",
+      "style": "stacked",
+      "scan": "compressed",
+      "success": true,
+      "latencyMs": 853,
+      "word": {
+        "edits": 1,
+        "total": 34
+      },
+      "character": {
+        "edits": 2,
+        "total": 223
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3
+        },
+        "value": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 0
+        },
+        "other": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "acceptedLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Requesting artist [label]",
+          "predicted": "Requesting artist [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Pickup counter [label]",
+          "predicted": "Pickup counter [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Account [label]",
+          "predicted": "Account [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Requesting artist → Hillside Players"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Pickup counter → Box office west"
+        }
+      ]
+    },
+    {
+      "id": "final-4",
+      "style": "cards",
+      "scan": "clean",
+      "success": true,
+      "latencyMs": 1393,
+      "word": {
+        "edits": 2,
+        "total": 38
+      },
+      "character": {
+        "edits": 4,
+        "total": 254
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 6,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Practice copy for the coordinator [other]",
+          "predicted": "Practice copy for the coordinator [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Supply bundle [label]",
+          "predicted": "Supply bundle [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Supply bundle → Drawing board"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Supply bundle → Storage pouch"
+        }
+      ]
+    },
+    {
+      "id": "final-5",
+      "style": "rows",
+      "scan": "mixed",
+      "success": true,
+      "latencyMs": 1384,
+      "word": {
+        "edits": 3,
+        "total": 34
+      },
+      "character": {
+        "edits": 5,
+        "total": 223
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 0
+        },
+        "other": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Staff contact [label]",
+          "predicted": "Staff contact [value]"
+        }
+      ]
+    },
+    {
+      "id": "final-6",
+      "style": "cards",
+      "scan": "gradient",
+      "success": true,
+      "latencyMs": 1599,
+      "word": {
+        "edits": 2,
+        "total": 38
+      },
+      "character": {
+        "edits": 3,
+        "total": 254
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3
+        },
+        "value": {
+          "tp": 6,
+          "fp": 6,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4
+      },
+      "allLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Practice copy for the coordinator [other]",
+          "predicted": "Practice copy for the coordinator [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Reading station [label]",
+          "predicted": "Reading station [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Requested aids [label]",
+          "predicted": "Requested aids [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Staff contact [label]",
+          "predicted": "Staff contact [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Reading station → Reading bay 4"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Requested aids → Page magnifier"
+        }
+      ]
+    },
+    {
+      "id": "final-7",
+      "style": "stacked",
+      "scan": "skew",
+      "success": true,
+      "latencyMs": 1270,
+      "word": {
+        "edits": 1,
+        "total": 32
+      },
+      "character": {
+        "edits": 2,
+        "total": 204
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 2
+        },
+        "value": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Firing room [label]",
+          "predicted": "Firing room [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Backup date [label]",
+          "predicted": "Backup date [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Practice copy for the coordinator [other]",
+          "predicted": "Practice copy for the coordinator [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Firing room → Unit D"
+        }
+      ]
+    },
+    {
+      "id": "final-8",
+      "style": "cards",
+      "scan": "low-resolution",
+      "success": true,
+      "latencyMs": 840,
+      "word": {
+        "edits": 8,
+        "total": 36
+      },
+      "character": {
+        "edits": 27,
+        "total": 235
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 2
+        },
+        "value": {
+          "tp": 5,
+          "fp": 6,
+          "fn": 1
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 4
+      },
+      "allLinks": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 4
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Practice copy for the coordinator [other]",
+          "predicted": "Practice copy for the coordinator [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Backup date [label]",
+          "predicted": "Backup date [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Studio member: → Riverlight Studio"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Firing room → Unit D"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Materials → Storage pouch"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Backup date → Coordinator desk"
+        }
+      ]
+    },
+    {
+      "id": "final-9",
+      "style": "rows",
+      "scan": "compressed",
+      "success": true,
+      "latencyMs": 1384,
+      "word": {
+        "edits": 1,
+        "total": 32
+      },
+      "character": {
+        "edits": 2,
+        "total": 215
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 0
+        },
+        "other": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "acceptedLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Approval desk [label]",
+          "predicted": "Approval desk [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Destination group → Beginner cohort"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Equipment needed → Foam mat"
+        }
+      ]
+    },
+    {
+      "id": "final-10",
+      "style": "cards",
+      "scan": "clean",
+      "success": true,
+      "latencyMs": 1365,
+      "word": {
+        "edits": 2,
+        "total": 36
+      },
+      "character": {
+        "edits": 4,
+        "total": 246
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3
+        },
+        "value": {
+          "tp": 6,
+          "fp": 6,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4
+      },
+      "allLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Practice copy for the coordinator [other]",
+          "predicted": "Practice copy for the coordinator [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Destination group [label]",
+          "predicted": "Destination group [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Equipment needed [label]",
+          "predicted": "Equipment needed [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Approval desk [label]",
+          "predicted": "Approval desk [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Destination group → Beginner cohort"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Equipment needed → Foam mat"
+        }
+      ]
+    },
+    {
+      "id": "final-11",
+      "style": "stacked",
+      "scan": "mixed",
+      "success": true,
+      "latencyMs": 1398,
+      "word": {
+        "edits": 2,
+        "total": 33
+      },
+      "character": {
+        "edits": 4,
+        "total": 205
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3
+        },
+        "value": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 0
+        },
+        "other": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        }
+      },
+      "acceptedLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Keys issued [label]",
+          "predicted": "Keys issued [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Contact [label]",
+          "predicted": "Contact [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Collection point [label]",
+          "predicted": "Collection point [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Collection point → South reception"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Keys issued → Side door key"
+        }
+      ]
+    },
+    {
+      "id": "final-12",
+      "style": "cards",
+      "scan": "gradient",
+      "success": true,
+      "latencyMs": 2065,
+      "word": {
+        "edits": 1,
+        "total": 35
+      },
+      "character": {
+        "edits": 2,
+        "total": 219
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3
+        },
+        "value": {
+          "tp": 5,
+          "fp": 6,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 3
+      },
+      "allLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 3
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Practice copy for the coordinator [other]",
+          "predicted": "Practice copy for the coordinator [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Collection point [label]",
+          "predicted": "Collection point [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Keys issued [label]",
+          "predicted": "Keys issued [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Contact [label]",
+          "predicted": "Contact [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Collection point → South reception"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Keys issued → Side door key"
+        }
+      ]
+    }
+  ]
+}

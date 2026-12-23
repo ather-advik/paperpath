@@ -1,0 +1,20 @@
+import { expect, test } from '@playwright/test'
+
+test('completeness categories navigate an unresolved field and its source by keyboard', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Try challenging form' }).click()
+  await expect(page.getByText('Analysis complete.', { exact: true })).toBeVisible({ timeout: 65_000 })
+  await page.getByRole('button', { name: 'Review completeness' }).click()
+  await expect(page.getByRole('heading', { name: 'Completeness review' })).toBeVisible()
+  const category = page.getByRole('button', { name: /^Labels without a value/ })
+  await category.focus()
+  await page.keyboard.press('Enter')
+  await expect(category).toHaveAttribute('aria-pressed', 'true')
+  const item = page.getByRole('button', { name: 'Review: Return locker:' })
+  await item.focus()
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('button', { name: 'Source: Return locker:' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByRole('textbox', { name: 'Corrected text' })).toHaveValue('Return locker:')
+  await expect(page.getByText(/may be blank in the original/)).toBeVisible()
+  await expect(page.getByRole('button', { name: /^Accepted links/ })).toBeVisible()
+})

@@ -1,0 +1,264 @@
+{
+  "width": 1200,
+  "height": 1510,
+  "entities": [
+    {
+      "id": "1",
+      "type": "header",
+      "text": "Ceramics firing request",
+      "order": 0,
+      "boxes": [
+        {
+          "x": 102,
+          "y": 114,
+          "width": 647,
+          "height": 48
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "type": "other",
+      "text": "Please keep a duplicate.",
+      "order": 1,
+      "boxes": [
+        {
+          "x": 102,
+          "y": 180,
+          "width": 245,
+          "height": 21
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "type": "label",
+      "text": "Shelf",
+      "order": 2,
+      "boxes": [
+        {
+          "x": 103,
+          "y": 317,
+          "width": 84,
+          "height": 26
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "type": "value",
+      "text": "Fern Station",
+      "order": 3,
+      "boxes": [
+        {
+          "x": 511,
+          "y": 320,
+          "width": 143,
+          "height": 19
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "type": "label",
+      "text": "Glaze",
+      "order": 4,
+      "boxes": [
+        {
+          "x": 104,
+          "y": 427,
+          "width": 73,
+          "height": 24
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "type": "value",
+      "text": "Honey ash",
+      "order": 5,
+      "boxes": [
+        {
+          "x": 433,
+          "y": 433,
+          "width": 124,
+          "height": 21
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "type": "label",
+      "text": "Firing group:",
+      "order": 6,
+      "boxes": [
+        {
+          "x": 105,
+          "y": 537,
+          "width": 154,
+          "height": 24
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "type": "value",
+      "text": "Round 41",
+      "order": 7,
+      "boxes": [
+        {
+          "x": 535,
+          "y": 535,
+          "width": 83,
+          "height": 19
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "type": "label",
+      "text": "Slot:",
+      "order": 8,
+      "boxes": [
+        {
+          "x": 109,
+          "y": 647,
+          "width": 74,
+          "height": 24
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "type": "label",
+      "text": "Witness",
+      "order": 9,
+      "boxes": [
+        {
+          "x": 108,
+          "y": 757,
+          "width": 110,
+          "height": 26
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "type": "value",
+      "text": "Mica Workshop",
+      "order": 10,
+      "boxes": [
+        {
+          "x": 438,
+          "y": 758,
+          "width": 178,
+          "height": 22
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "type": "value",
+      "text": "Second collection",
+      "order": 11,
+      "boxes": [
+        {
+          "x": 441,
+          "y": 789,
+          "width": 204,
+          "height": 21
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "type": "other",
+      "text": "File with the next batch.",
+      "order": 12,
+      "boxes": [
+        {
+          "x": 102,
+          "y": 1170,
+          "width": 289,
+          "height": 22
+        }
+      ]
+    }
+  ],
+  "expected": {
+    "classes": [
+      {
+        "type": "header",
+        "score": 0.9993352188815677
+      },
+      {
+        "type": "other",
+        "score": 0.9081412316240707
+      },
+      {
+        "type": "label",
+        "score": 0.9709568720347336
+      },
+      {
+        "type": "value",
+        "score": 0.741799376029781
+      },
+      {
+        "type": "label",
+        "score": 0.917481726105941
+      },
+      {
+        "type": "value",
+        "score": 0.9530704371969446
+      },
+      {
+        "type": "label",
+        "score": 0.9993241982454
+      },
+      {
+        "type": "value",
+        "score": 0.9999991056598136
+      },
+      {
+        "type": "label",
+        "score": 0.9916154482408386
+      },
+      {
+        "type": "value",
+        "score": 0.8431670050962462
+      },
+      {
+        "type": "value",
+        "score": 0.6300916397737331
+      },
+      {
+        "type": "value",
+        "score": 0.9999215536528212
+      },
+      {
+        "type": "other",
+        "score": 0.9110209557095477
+      }
+    ],
+    "links": [
+      {
+        "labelId": "3",
+        "valueId": "4",
+        "score": 0.9237782484974076,
+        "uncertain": false
+      },
+      {
+        "labelId": "5",
+        "valueId": "6",
+        "score": 0.9882289608037352,
+        "uncertain": false
+      },
+      {
+        "labelId": "7",
+        "valueId": "8",
+        "score": 0.9736254196284406,
+        "uncertain": false
+      }
+    ]
+  }
+}

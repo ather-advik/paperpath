@@ -1,0 +1,21 @@
+{
+  "protocol": "Single held-out original synthetic PNG in desktop Chromium. Elapsed time from upload to accessible export availability includes initial OCR worker startup. WER and CER lowercase and collapse whitespace. Entity metrics use greedy one-to-one normalized bounding-box IoU ≥ 0.50 and exact semantic type. Relationship metrics exclude tentative links and require matching ground-truth endpoints.",
+  "fixture": "unseen.png",
+  "words": 37,
+  "wordErrorRate": 0,
+  "characters": 242,
+  "characterErrorRate": 0,
+  "latencyMs": 1468,
+  "entity": {
+    "precision": 0.7857142857142857,
+    "recall": 0.7857142857142857,
+    "f1": 0.7857142857142857
+  },
+  "relationship": {
+    "precision": 1,
+    "recall": 0.6,
+    "f1": 0.7499999999999999
+  },
+  "acceptedLinks": 3,
+  "tentativeLinks": 0
+}

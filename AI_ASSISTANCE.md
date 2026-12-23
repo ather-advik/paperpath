@@ -1,0 +1,5 @@
+# AI assistance
+
+The user supplied PaperPath's name, product directive, contest context, acceptance criteria, and constraints. Codex and its subagents authored the implementation, fictional fixtures, model training code, tests, and project documentation in response to those requirements. Benchmark artifacts were produced by the checked-in experiment code and the executed test environment. The project contains no attributed user implementation, user testimonials, external expert review, or independent end-user validation.
+
+During competition preparation, Codex ran independently scoped model, research-interface, judging and verification workstreams. The judging review identified two interaction problems in completeness review and the integration owner corrected them. Verification reviewed the benchmark matching definition and checked the staged nearby-suggestion interaction. The model workstream trained and froze a candidate against separate development data. The final evaluator kept fresh test labels out of model selection. This records development assistance and does not imply a sponsor integration or a prize eligibility determination.

@@ -1,0 +1,35 @@
+{
+  "scope": "Replay of the audited 30-scan synthetic regression suite. This suite is not an untouched holdout.",
+  "method": "First failing stage per gold link with deterministic one-to-one IoU >= 0.5 endpoints. Missing endpoints are heuristic: the region/geometry category requires overlapping OCR with a shared normalized token. Unmatched text/geometry can include omitted, damaged or displaced OCR and is not definitive proof of an OCR omission.",
+  "documents": 30,
+  "expectedLinks": 160,
+  "counts": {
+    "semantic misclassification": 69,
+    "score below proposal threshold": 20,
+    "correct accepted": 67,
+    "confidence abstention on correct proposal": 3,
+    "incorrect candidate ranking": 1
+  },
+  "examples": {
+    "semantic misclassification": {
+      "form": "challenge-01",
+      "label": "Desk operator:",
+      "value": "Morgan Reed"
+    },
+    "score below proposal threshold": {
+      "form": "challenge-01",
+      "label": "District",
+      "value": "Crescent Annex"
+    },
+    "confidence abstention on correct proposal": {
+      "form": "challenge-04",
+      "label": "Lamp set:",
+      "value": "Amber lantern"
+    },
+    "incorrect candidate ranking": {
+      "form": "challenge-07",
+      "label": "Transfer notes:",
+      "value": "Routing sheet"
+    }
+  }
+}

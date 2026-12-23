@@ -1,0 +1,402 @@
+{
+  "trainingDocumentsBeforeAugmentation": 96,
+  "developmentDocuments": 36,
+  "scope": "Synthetic annotated regions. No browser challenge data or OCR output used for model selection.",
+  "rule": "Maximize accepted micro F1 with no decline in recall and at most 2 percentage points of precision loss. Existing model wins ties.",
+  "unchanged": {
+    "proposalThreshold": 0.6,
+    "acceptanceThreshold": 0.65,
+    "ambiguityMargin": 0.12
+  },
+  "selected": "typography-x1",
+  "models": {
+    "audited": {
+      "entities": {
+        "macro": {
+          "precision": 0.90819158725918,
+          "recall": 0.8694121447028424,
+          "f1-score": 0.8842527447710374,
+          "support": 460.0
+        },
+        "microF1": 0.85,
+        "byClass": {
+          "header": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 36.0
+          },
+          "label": {
+            "precision": 0.8713450292397661,
+            "recall": 0.8277777777777777,
+            "f1-score": 0.8490028490028491,
+            "support": 180.0
+          },
+          "other": {
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1-score": 0.875,
+            "support": 72.0
+          },
+          "value": {
+            "precision": 0.7614213197969543,
+            "recall": 0.872093023255814,
+            "f1-score": 0.8130081300813008,
+            "support": 172.0
+          }
+        },
+        "confusionMatrix": [
+          [
+            36,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            149,
+            0,
+            31
+          ],
+          [
+            0,
+            0,
+            56,
+            16
+          ],
+          [
+            0,
+            22,
+            0,
+            150
+          ]
+        ],
+        "labels": [
+          "header",
+          "label",
+          "other",
+          "value"
+        ],
+        "baselineMacroF1": 0.8189964567301226
+      },
+      "relationships": {
+        "proposed": {
+          "precision": 0.8814814814814815,
+          "recall": 0.6918604651162791,
+          "f1": 0.7752442996742671,
+          "truePositive": 119,
+          "falsePositive": 16,
+          "falseNegative": 53
+        },
+        "accepted": {
+          "precision": 0.9047619047619048,
+          "recall": 0.6627906976744186,
+          "f1": 0.7651006711409396,
+          "truePositive": 114,
+          "falsePositive": 12,
+          "falseNegative": 58
+        },
+        "geometryBaseline": {
+          "precision": 0.6477272727272727,
+          "recall": 0.6627906976744186,
+          "f1": 0.6551724137931033,
+          "truePositive": 114,
+          "falsePositive": 62,
+          "falseNegative": 58
+        }
+      },
+      "medianInferenceMs": 0.16144999995049147
+    },
+    "typography-x1": {
+      "entities": {
+        "macro": {
+          "precision": 0.9217165692472862,
+          "recall": 0.8823643410852713,
+          "f1-score": 0.8968511406138915,
+          "support": 460.0
+        },
+        "microF1": 0.8695652173913043,
+        "byClass": {
+          "header": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 36.0
+          },
+          "label": {
+            "precision": 0.9096385542168675,
+            "recall": 0.8388888888888889,
+            "f1-score": 0.8728323699421965,
+            "support": 180.0
+          },
+          "other": {
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1-score": 0.875,
+            "support": 72.0
+          },
+          "value": {
+            "precision": 0.7772277227722773,
+            "recall": 0.9127906976744186,
+            "f1-score": 0.839572192513369,
+            "support": 172.0
+          }
+        },
+        "confusionMatrix": [
+          [
+            36,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            151,
+            0,
+            29
+          ],
+          [
+            0,
+            0,
+            56,
+            16
+          ],
+          [
+            0,
+            15,
+            0,
+            157
+          ]
+        ],
+        "labels": [
+          "header",
+          "label",
+          "other",
+          "value"
+        ],
+        "baselineMacroF1": 0.8189964567301226
+      },
+      "relationships": {
+        "proposed": {
+          "precision": 0.900709219858156,
+          "recall": 0.7383720930232558,
+          "f1": 0.8115015974440893,
+          "truePositive": 127,
+          "falsePositive": 14,
+          "falseNegative": 45
+        },
+        "accepted": {
+          "precision": 0.9312977099236641,
+          "recall": 0.7093023255813954,
+          "f1": 0.8052805280528054,
+          "truePositive": 122,
+          "falsePositive": 9,
+          "falseNegative": 50
+        },
+        "geometryBaseline": {
+          "precision": 0.6944444444444444,
+          "recall": 0.7267441860465116,
+          "f1": 0.7102272727272727,
+          "truePositive": 125,
+          "falsePositive": 55,
+          "falseNegative": 47
+        }
+      },
+      "medianInferenceMs": 0.150949999920158
+    },
+    "typography-x2": {
+      "entities": {
+        "macro": {
+          "precision": 0.9206224809673086,
+          "recall": 0.8809754521963824,
+          "f1-score": 0.8954746376811594,
+          "support": 460.0
+        },
+        "microF1": 0.8673913043478261,
+        "byClass": {
+          "header": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 36.0
+          },
+          "label": {
+            "precision": 0.9090909090909091,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.8695652173913043,
+            "support": 180.0
+          },
+          "other": {
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1-score": 0.875,
+            "support": 72.0
+          },
+          "value": {
+            "precision": 0.7733990147783252,
+            "recall": 0.9127906976744186,
+            "f1-score": 0.8373333333333334,
+            "support": 172.0
+          }
+        },
+        "confusionMatrix": [
+          [
+            36,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            30
+          ],
+          [
+            0,
+            0,
+            56,
+            16
+          ],
+          [
+            0,
+            15,
+            0,
+            157
+          ]
+        ],
+        "labels": [
+          "header",
+          "label",
+          "other",
+          "value"
+        ],
+        "baselineMacroF1": 0.8189964567301226
+      },
+      "relationships": {
+        "proposed": {
+          "precision": 0.9057971014492754,
+          "recall": 0.7267441860465116,
+          "f1": 0.8064516129032258,
+          "truePositive": 125,
+          "falsePositive": 13,
+          "falseNegative": 47
+        },
+        "accepted": {
+          "precision": 0.9307692307692308,
+          "recall": 0.7034883720930233,
+          "f1": 0.8013245033112582,
+          "truePositive": 121,
+          "falsePositive": 9,
+          "falseNegative": 51
+        },
+        "geometryBaseline": {
+          "precision": 0.6871508379888268,
+          "recall": 0.7151162790697675,
+          "f1": 0.7008547008547008,
+          "truePositive": 123,
+          "falsePositive": 56,
+          "falseNegative": 49
+        }
+      },
+      "medianInferenceMs": 0.13830000000325526
+    },
+    "typography-x2-regularized": {
+      "entities": {
+        "macro": {
+          "precision": 0.91524064171123,
+          "recall": 0.8765503875968992,
+          "f1-score": 0.8912210424710425,
+          "support": 460.0
+        },
+        "microF1": 0.8608695652173913,
+        "byClass": {
+          "header": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 36.0
+          },
+          "label": {
+            "precision": 0.888235294117647,
+            "recall": 0.8388888888888889,
+            "f1-score": 0.8628571428571429,
+            "support": 180.0
+          },
+          "other": {
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1-score": 0.875,
+            "support": 72.0
+          },
+          "value": {
+            "precision": 0.7727272727272727,
+            "recall": 0.8895348837209303,
+            "f1-score": 0.827027027027027,
+            "support": 172.0
+          }
+        },
+        "confusionMatrix": [
+          [
+            36,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            151,
+            0,
+            29
+          ],
+          [
+            0,
+            0,
+            56,
+            16
+          ],
+          [
+            0,
+            19,
+            0,
+            153
+          ]
+        ],
+        "labels": [
+          "header",
+          "label",
+          "other",
+          "value"
+        ],
+        "baselineMacroF1": 0.8189964567301226
+      },
+      "relationships": {
+        "proposed": {
+          "precision": 0.9029850746268657,
+          "recall": 0.7034883720930233,
+          "f1": 0.7908496732026145,
+          "truePositive": 121,
+          "falsePositive": 13,
+          "falseNegative": 51
+        },
+        "accepted": {
+          "precision": 0.9285714285714286,
+          "recall": 0.6802325581395349,
+          "f1": 0.785234899328859,
+          "truePositive": 117,
+          "falsePositive": 9,
+          "falseNegative": 55
+        },
+        "geometryBaseline": {
+          "precision": 0.6742857142857143,
+          "recall": 0.686046511627907,
+          "f1": 0.6801152737752162,
+          "truePositive": 118,
+          "falsePositive": 57,
+          "falseNegative": 54
+        }
+      },
+      "medianInferenceMs": 0.1480500000070606
+    }
+  }
+}

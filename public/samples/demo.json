@@ -1,0 +1,280 @@
+{
+  "id": "demo",
+  "family": "Community repair intake",
+  "layout": "row",
+  "width": 1200,
+  "height": 1510,
+  "entities": [
+    {
+      "id": "1",
+      "text": "Community repair intake",
+      "type": "header",
+      "boxes": [
+        {
+          "x": 80,
+          "y": 80,
+          "width": 563,
+          "height": 46
+        }
+      ],
+      "confidence": 1,
+      "order": 0
+    },
+    {
+      "id": "2",
+      "text": "Fictional example",
+      "type": "other",
+      "boxes": [
+        {
+          "x": 80,
+          "y": 159,
+          "width": 200,
+          "height": 24
+        }
+      ],
+      "confidence": 1,
+      "order": 1
+    },
+    {
+      "id": "3",
+      "text": "Repair site:",
+      "type": "label",
+      "boxes": [
+        {
+          "x": 80,
+          "y": 284,
+          "width": 176,
+          "height": 29
+        }
+      ],
+      "confidence": 1,
+      "order": 2
+    },
+    {
+      "id": "4",
+      "text": "Bluebird Hall",
+      "type": "value",
+      "boxes": [
+        {
+          "x": 535,
+          "y": 284,
+          "width": 182,
+          "height": 23
+        }
+      ],
+      "confidence": 1,
+      "order": 3
+    },
+    {
+      "id": "5",
+      "text": "Appointment date:",
+      "type": "label",
+      "boxes": [
+        {
+          "x": 80,
+          "y": 410,
+          "width": 287,
+          "height": 29
+        }
+      ],
+      "confidence": 1,
+      "order": 4
+    },
+    {
+      "id": "6",
+      "text": "December 29, 2026",
+      "type": "value",
+      "boxes": [
+        {
+          "x": 535,
+          "y": 410,
+          "width": 284,
+          "height": 28
+        }
+      ],
+      "confidence": 1,
+      "order": 5
+    },
+    {
+      "id": "7",
+      "text": "Start time:",
+      "type": "label",
+      "boxes": [
+        {
+          "x": 80,
+          "y": 536,
+          "width": 159,
+          "height": 23
+        }
+      ],
+      "confidence": 1,
+      "order": 6
+    },
+    {
+      "id": "8",
+      "text": "09:30 AM",
+      "type": "value",
+      "boxes": [
+        {
+          "x": 535,
+          "y": 536,
+          "width": 138,
+          "height": 23
+        }
+      ],
+      "confidence": 1,
+      "order": 7
+    },
+    {
+      "id": "9",
+      "text": "Item type:",
+      "type": "label",
+      "boxes": [
+        {
+          "x": 80,
+          "y": 662,
+          "width": 153,
+          "height": 29
+        }
+      ],
+      "confidence": 1,
+      "order": 8
+    },
+    {
+      "id": "10",
+      "text": "Desk lamp",
+      "type": "value",
+      "boxes": [
+        {
+          "x": 535,
+          "y": 662,
+          "width": 152,
+          "height": 29
+        }
+      ],
+      "confidence": 1,
+      "order": 9
+    },
+    {
+      "id": "11",
+      "text": "Visit window:",
+      "type": "label",
+      "boxes": [
+        {
+          "x": 79,
+          "y": 788,
+          "width": 208,
+          "height": 23
+        }
+      ],
+      "confidence": 1,
+      "order": 10
+    },
+    {
+      "id": "12",
+      "text": "Morning",
+      "type": "value",
+      "boxes": [
+        {
+          "x": 535,
+          "y": 788,
+          "width": 117,
+          "height": 29
+        }
+      ],
+      "confidence": 1,
+      "order": 11
+    },
+    {
+      "id": "13",
+      "text": "Parts:",
+      "type": "label",
+      "boxes": [
+        {
+          "x": 80,
+          "y": 914,
+          "width": 91,
+          "height": 23
+        }
+      ],
+      "confidence": 1,
+      "order": 12
+    },
+    {
+      "id": "14",
+      "text": "Copper wire",
+      "type": "value",
+      "boxes": [
+        {
+          "x": 535,
+          "y": 914,
+          "width": 174,
+          "height": 29
+        }
+      ],
+      "confidence": 1,
+      "order": 13
+    },
+    {
+      "id": "15",
+      "text": "Blue switch",
+      "type": "value",
+      "boxes": [
+        {
+          "x": 535,
+          "y": 953,
+          "width": 162,
+          "height": 23
+        }
+      ],
+      "confidence": 1,
+      "order": 14
+    },
+    {
+      "id": "16",
+      "text": "Blank fields indicate unavailable information.",
+      "type": "other",
+      "boxes": [
+        {
+          "x": 80,
+          "y": 1380,
+          "width": 503,
+          "height": 19
+        }
+      ],
+      "confidence": 1,
+      "order": 15
+    }
+  ],
+  "links": [
+    {
+      "labelId": "3",
+      "valueId": "4"
+    },
+    {
+      "labelId": "5",
+      "valueId": "6"
+    },
+    {
+      "labelId": "7",
+      "valueId": "8"
+    },
+    {
+      "labelId": "9",
+      "valueId": "10"
+    },
+    {
+      "labelId": "11",
+      "valueId": "12"
+    },
+    {
+      "labelId": "13",
+      "valueId": "14"
+    },
+    {
+      "labelId": "13",
+      "valueId": "15"
+    }
+  ],
+  "transcript": "Community repair intake\nFictional example\nRepair site:\nBluebird Hall\nAppointment date:\nDecember 29, 2026\nStart time:\n09:30 AM\nItem type:\nDesk lamp\nVisit window:\nMorning\nParts:\nCopper wire\nBlue switch\nBlank fields indicate unavailable information."
+}

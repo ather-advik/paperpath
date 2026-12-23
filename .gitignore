@@ -1,0 +1,11 @@
+node_modules/
+dist/
+public/runtime/
+playwright-report/
+test-results/
+.venv/
+__pycache__/
+*.pyc
+.ml-venv/
+test-results-challenge/
+test-results-competition-diagnostics/

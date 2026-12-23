@@ -1,0 +1,2147 @@
+{
+  "schemaVersion": 1,
+  "run": "competition-regression",
+  "fixtureSuite": "paperpath-independent-thirty-v1",
+  "synthetic": true,
+  "fixtureFamilies": 10,
+  "browser": "159.0.4402.78",
+  "platform": "win32",
+  "method": {
+    "entity": "Greedy one-to-one geometry match by descending union-box IoU, minimum 0.50. Wrong type is a false positive for predicted class and a false negative for expected class. Unmatched predictions and truth remain in denominators. Macro averages the four class rates.",
+    "relationship": "An exact relation requires correctly typed geometry-matched endpoints and a directed gold label-to-value pair. Accepted links exclude uncertain proposals. Duplicate predictions are false positives. All unsupported gold links count as false negatives.",
+    "ocr": "NFKC, lowercase and collapse whitespace. Compare OCR order to geometry-grouped gold. Sum edit counts and reference lengths across all documents. Layout ordering errors can contribute to WER and CER.",
+    "failedImports": "No predictions. All expected entities, links and characters remain in denominators. Portable benchmark wait limit 22 seconds per scan.",
+    "latency": "File selection to analysis-completed status or explicit error. Includes browser and OCR worker initialization. Excludes benchmark raster drawing and download.",
+    "provenance": "Independent fictional template families. Canvas generates pixel-only PNG/JPEG and expected regions from text metrics and applied rotation."
+  },
+  "aggregate": {
+    "documents": 30,
+    "successfulImports": 30,
+    "failedImports": 0,
+    "wordErrorRate": {
+      "edits": 9,
+      "total": 1057,
+      "rate": 0.008514664143803218
+    },
+    "characterErrorRate": {
+      "edits": 9,
+      "total": 6575,
+      "rate": 0.0013688212927756654
+    },
+    "entities": {
+      "micro": {
+        "tp": 304,
+        "fp": 127,
+        "fn": 96,
+        "precision": 0.7053364269141531,
+        "recall": 0.76,
+        "f1": 0.7316486161251504
+      },
+      "byType": {
+        "header": {
+          "tp": 30,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.9375,
+          "recall": 1,
+          "f1": 0.967741935483871
+        },
+        "label": {
+          "tp": 123,
+          "fp": 13,
+          "fn": 27,
+          "precision": 0.9044117647058824,
+          "recall": 0.82,
+          "f1": 0.8601398601398601
+        },
+        "value": {
+          "tp": 147,
+          "fp": 112,
+          "fn": 13,
+          "precision": 0.5675675675675675,
+          "recall": 0.91875,
+          "f1": 0.7016706443914081
+        },
+        "other": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 56,
+          "precision": 1,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        }
+      },
+      "macro": {
+        "precision": 0.8523698330683624,
+        "recall": 0.7013541666666666,
+        "f1": 0.6636381100037848
+      }
+    },
+    "acceptedLinks": {
+      "tp": 105,
+      "fp": 2,
+      "fn": 55,
+      "precision": 0.9813084112149533,
+      "recall": 0.65625,
+      "f1": 0.7865168539325843
+    },
+    "allLinks": {
+      "tp": 107,
+      "fp": 3,
+      "fn": 53,
+      "precision": 0.9727272727272728,
+      "recall": 0.66875,
+      "f1": 0.7925925925925926
+    },
+    "latencyMs": {
+      "median": 965,
+      "p95": 2009
+    }
+  },
+  "documents": [
+    {
+      "id": "challenge-01",
+      "style": "rows",
+      "scan": "clean",
+      "success": true,
+      "latencyMs": 2009,
+      "word": {
+        "edits": 1,
+        "total": 34
+      },
+      "character": {
+        "edits": 1,
+        "total": 213
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Community handover ticket [other]",
+          "predicted": "Community handover ticket [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Backup desk [label]",
+          "predicted": "Backup desk [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Outgoing bundle: → Folded stand"
+        }
+      ]
+    },
+    {
+      "id": "challenge-02",
+      "style": "stacked",
+      "scan": "compressed",
+      "success": true,
+      "latencyMs": 1387,
+      "word": {
+        "edits": 0,
+        "total": 36
+      },
+      "character": {
+        "edits": 0,
+        "total": 225
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Community handover ticket [other]",
+          "predicted": "Community handover ticket [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Backup desk [label]",
+          "predicted": "Backup desk [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Fictional desk record   /   Copy 2-2 [other]",
+          "predicted": "Fictional desk record / Copy 2-2 [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Backup desk → Fairbank Studio"
+        }
+      ]
+    },
+    {
+      "id": "challenge-03",
+      "style": "cards",
+      "scan": "low-resolution",
+      "success": true,
+      "latencyMs": 871,
+      "word": {
+        "edits": 2,
+        "total": 35
+      },
+      "character": {
+        "edits": 2,
+        "total": 221
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 2,
+          "fn": 1
+        },
+        "value": {
+          "tp": 4,
+          "fp": 6,
+          "fn": 2
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 4
+      },
+      "allLinks": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 4
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Outgoing bundle [label]",
+          "predicted": "Outgoing bundle [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Community handover ticket [other]",
+          "predicted": "Community handover ticket [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Before noon [value]",
+          "predicted": "Before noon [label]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Robin Vale [value]",
+          "predicted": "Robin Vale [label]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Desk operator → Robin Vale"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Check in time → Before noon"
+        }
+      ]
+    },
+    {
+      "id": "challenge-04",
+      "style": "rows",
+      "scan": "skew",
+      "success": true,
+      "latencyMs": 873,
+      "word": {
+        "edits": 1,
+        "total": 39
+      },
+      "character": {
+        "edits": 1,
+        "total": 234
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Fictional desk record   /   Copy 3-1 [other]",
+          "predicted": "Fictional desk record / Copy 3-1 [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Receipt copy [label]",
+          "predicted": "Receipt copy [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Loan stub for the return tray [other]",
+          "predicted": "Loan stub for the return tray [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Lamp set: → Amber lantern"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Lamp set: → Spare brass clip"
+        }
+      ]
+    },
+    {
+      "id": "challenge-05",
+      "style": "stacked",
+      "scan": "gradient",
+      "success": true,
+      "latencyMs": 1541,
+      "word": {
+        "edits": 0,
+        "total": 35
+      },
+      "character": {
+        "edits": 0,
+        "total": 211
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 5,
+          "fp": 1,
+          "fn": 0
+        },
+        "value": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 1
+        },
+        "other": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Amber lantern [value]",
+          "predicted": "Amber lantern [label]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Lamp set → Amber lantern"
+        }
+      ]
+    },
+    {
+      "id": "challenge-06",
+      "style": "cards",
+      "scan": "mixed",
+      "success": true,
+      "latencyMs": 870,
+      "word": {
+        "edits": 0,
+        "total": 40
+      },
+      "character": {
+        "edits": 0,
+        "total": 247
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 6,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Lamp set [label]",
+          "predicted": "Lamp set [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Loan stub for the return tray [other]",
+          "predicted": "Loan stub for the return tray [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Lamp set → Amber lantern"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Lamp set → Spare brass clip"
+        }
+      ]
+    },
+    {
+      "id": "challenge-07",
+      "style": "rows",
+      "scan": "compressed",
+      "success": true,
+      "latencyMs": 965,
+      "word": {
+        "edits": 0,
+        "total": 34
+      },
+      "character": {
+        "edits": 0,
+        "total": 215
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1
+        },
+        "value": {
+          "tp": 4,
+          "fp": 4,
+          "fn": 1
+        },
+        "other": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Robin Vale [value]",
+          "predicted": "Robin Vale [label]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Supervisor [label]",
+          "predicted": "Supervisor [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Caller: → Robin Vale"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Transfer notes: → Routing sheet"
+        }
+      ]
+    },
+    {
+      "id": "challenge-08",
+      "style": "stacked",
+      "scan": "low-resolution",
+      "success": true,
+      "latencyMs": 958,
+      "word": {
+        "edits": 0,
+        "total": 34
+      },
+      "character": {
+        "edits": 0,
+        "total": 216
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0
+        },
+        "value": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 0
+        },
+        "other": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "acceptedLinks": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "allLinks": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "failureCases": []
+    },
+    {
+      "id": "challenge-09",
+      "style": "cards",
+      "scan": "clean",
+      "success": true,
+      "latencyMs": 1595,
+      "word": {
+        "edits": 0,
+        "total": 37
+      },
+      "character": {
+        "edits": 0,
+        "total": 227
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 1
+        },
+        "other": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Cedar Wren [value]",
+          "predicted": "Cedar Wren [label]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Transfer notes [label]",
+          "predicted": "Transfer notes [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Fictional desk record   /   Copy 4-3 [other]",
+          "predicted": "Fictional desk record / Copy 4-3 [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Caller → Cedar Wren"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Transfer notes → East gate receipt"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Transfer notes → Routing sheet"
+        }
+      ]
+    },
+    {
+      "id": "challenge-10",
+      "style": "rows",
+      "scan": "gradient",
+      "success": true,
+      "latencyMs": 1836,
+      "word": {
+        "edits": 0,
+        "total": 35
+      },
+      "character": {
+        "edits": 0,
+        "total": 228
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Copy for the evening assembly [other]",
+          "predicted": "Copy for the evening assembly [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Seal number [label]",
+          "predicted": "Seal number [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Gallery → Crescent Annex"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Crate contents: → Cardboard supports"
+        }
+      ]
+    },
+    {
+      "id": "challenge-11",
+      "style": "stacked",
+      "scan": "mixed",
+      "success": true,
+      "latencyMs": 1363,
+      "word": {
+        "edits": 0,
+        "total": 37
+      },
+      "character": {
+        "edits": 0,
+        "total": 219
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0
+        },
+        "value": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "allLinks": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Copy for the evening assembly [other]",
+          "predicted": "Copy for the evening assembly [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Fictional desk record   /   Copy 5-2 [other]",
+          "predicted": "Fictional desk record / Copy 5-2 [value]"
+        }
+      ]
+    },
+    {
+      "id": "challenge-12",
+      "style": "cards",
+      "scan": "skew",
+      "success": true,
+      "latencyMs": 863,
+      "word": {
+        "edits": 0,
+        "total": 38
+      },
+      "character": {
+        "edits": 0,
+        "total": 236
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 1
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Winter Lee [value]",
+          "predicted": "Winter Lee [label]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Crate contents [label]",
+          "predicted": "Crate contents [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Copy for the evening assembly [other]",
+          "predicted": "Copy for the evening assembly [header]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Floor lead → Winter Lee"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Crate contents → Two cloth wraps"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Crate contents → Cardboard supports"
+        }
+      ]
+    },
+    {
+      "id": "challenge-13",
+      "style": "rows",
+      "scan": "low-resolution",
+      "success": true,
+      "latencyMs": 862,
+      "word": {
+        "edits": 0,
+        "total": 33
+      },
+      "character": {
+        "edits": 0,
+        "total": 206
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 2
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Visitor space allocation [other]",
+          "predicted": "Visitor space allocation [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Pickup point [label]",
+          "predicted": "Pickup point [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Lot zone [label]",
+          "predicted": "Lot zone [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Pickup point → Field House East"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Permit notes: → Visitor card"
+        }
+      ]
+    },
+    {
+      "id": "challenge-14",
+      "style": "stacked",
+      "scan": "clean",
+      "success": true,
+      "latencyMs": 880,
+      "word": {
+        "edits": 0,
+        "total": 34
+      },
+      "character": {
+        "edits": 0,
+        "total": 204
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "allLinks": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Visitor space allocation [other]",
+          "predicted": "Visitor space allocation [value]"
+        }
+      ]
+    },
+    {
+      "id": "challenge-15",
+      "style": "cards",
+      "scan": "compressed",
+      "success": true,
+      "latencyMs": 1413,
+      "word": {
+        "edits": 0,
+        "total": 35
+      },
+      "character": {
+        "edits": 0,
+        "total": 221
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 1
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Visitor space allocation [other]",
+          "predicted": "Visitor space allocation [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Morgan Reed [value]",
+          "predicted": "Morgan Reed [label]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Permit notes [label]",
+          "predicted": "Permit notes [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Visitor name → Morgan Reed"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Permit notes → Window tag"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Permit notes → Visitor card"
+        }
+      ]
+    },
+    {
+      "id": "challenge-16",
+      "style": "rows",
+      "scan": "mixed",
+      "success": true,
+      "latencyMs": 1360,
+      "word": {
+        "edits": 1,
+        "total": 33
+      },
+      "character": {
+        "edits": 1,
+        "total": 207
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1
+        },
+        "value": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 1
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 3
+      },
+      "allLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 3
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Winter Lee [value]",
+          "predicted": "Winter Lee [label]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Workshop intake record [other]",
+          "predicted": "Workshop intake record [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Reference [label]",
+          "predicted": "Reference [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Organizer: → Winter Lee"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Service shop → Fairbank Studio"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Replace items: → Long shelf pin"
+        }
+      ]
+    },
+    {
+      "id": "challenge-17",
+      "style": "stacked",
+      "scan": "skew",
+      "success": true,
+      "latencyMs": 1093,
+      "word": {
+        "edits": 0,
+        "total": 32
+      },
+      "character": {
+        "edits": 0,
+        "total": 197
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Service shop [label]",
+          "predicted": "Service shop [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Workshop intake record [other]",
+          "predicted": "Workshop intake record [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Service shop → Birch Hall"
+        }
+      ]
+    },
+    {
+      "id": "challenge-18",
+      "style": "cards",
+      "scan": "gradient",
+      "success": true,
+      "latencyMs": 1566,
+      "word": {
+        "edits": 0,
+        "total": 36
+      },
+      "character": {
+        "edits": 0,
+        "total": 236
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 6,
+          "fp": 3,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 1,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Workshop intake record [other]",
+          "predicted": "Workshop intake record [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Replace items [label]",
+          "predicted": "Replace items [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Fictional desk record   /   Copy 7-3 [other]",
+          "predicted": "Fictional desk record / Copy 7-3 [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Replace items → New felt pads"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Replace items → Long shelf pin"
+        }
+      ]
+    },
+    {
+      "id": "challenge-19",
+      "style": "rows",
+      "scan": "clean",
+      "success": true,
+      "latencyMs": 864,
+      "word": {
+        "edits": 1,
+        "total": 34
+      },
+      "character": {
+        "edits": 1,
+        "total": 219
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Copy for the welcome desk [other]",
+          "predicted": "Copy for the welcome desk [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Secondary group [label]",
+          "predicted": "Secondary group [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Assigned duties: → Refreshment duty"
+        }
+      ]
+    },
+    {
+      "id": "challenge-20",
+      "style": "stacked",
+      "scan": "compressed",
+      "success": true,
+      "latencyMs": 857,
+      "word": {
+        "edits": 0,
+        "total": 36
+      },
+      "character": {
+        "edits": 0,
+        "total": 227
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 2
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Copy for the welcome desk [other]",
+          "predicted": "Copy for the welcome desk [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Assigned duties [label]",
+          "predicted": "Assigned duties [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Secondary group [label]",
+          "predicted": "Secondary group [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Fictional desk record   /   Copy 8-2 [other]",
+          "predicted": "Fictional desk record / Copy 8-2 [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Assigned duties → Door tally"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Secondary group → Fairbank Studio"
+        }
+      ]
+    },
+    {
+      "id": "challenge-21",
+      "style": "cards",
+      "scan": "low-resolution",
+      "success": true,
+      "latencyMs": 838,
+      "word": {
+        "edits": 0,
+        "total": 35
+      },
+      "character": {
+        "edits": 0,
+        "total": 220
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 2,
+          "fn": 1
+        },
+        "value": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 2
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4
+      },
+      "allLinks": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Assigned duties [label]",
+          "predicted": "Assigned duties [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Copy for the welcome desk [other]",
+          "predicted": "Copy for the welcome desk [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Before noon [value]",
+          "predicted": "Before noon [label]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Robin Vale [value]",
+          "predicted": "Robin Vale [label]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Team member → Robin Vale"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Handover at → Before noon"
+        }
+      ]
+    },
+    {
+      "id": "challenge-22",
+      "style": "rows",
+      "scan": "skew",
+      "success": true,
+      "latencyMs": 1362,
+      "word": {
+        "edits": 2,
+        "total": 36
+      },
+      "character": {
+        "edits": 2,
+        "total": 233
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Alternate shelf [label]",
+          "predicted": "Alternate shelf [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Fictional desk record   /   Copy 9-1 [other]",
+          "predicted": "Fictional desk record / Copy g-1 [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Donation shelf record [other]",
+          "predicted": "Donation shelf record [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Association → Field House East"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Seed packets: → City pea mix"
+        }
+      ]
+    },
+    {
+      "id": "challenge-23",
+      "style": "stacked",
+      "scan": "gradient",
+      "success": true,
+      "latencyMs": 2039,
+      "word": {
+        "edits": 0,
+        "total": 32
+      },
+      "character": {
+        "edits": 0,
+        "total": 214
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Donation shelf record [other]",
+          "predicted": "Donation shelf record [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Seed packets → Three bean envelopes"
+        }
+      ]
+    },
+    {
+      "id": "challenge-24",
+      "style": "cards",
+      "scan": "mixed",
+      "success": true,
+      "latencyMs": 1369,
+      "word": {
+        "edits": 0,
+        "total": 36
+      },
+      "character": {
+        "edits": 0,
+        "total": 239
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 6,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Donation shelf record [other]",
+          "predicted": "Donation shelf record [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Seed packets [label]",
+          "predicted": "Seed packets [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Seed packets → Three bean envelopes"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Seed packets → City pea mix"
+        }
+      ]
+    },
+    {
+      "id": "challenge-25",
+      "style": "rows",
+      "scan": "compressed",
+      "success": true,
+      "latencyMs": 1424,
+      "word": {
+        "edits": 1,
+        "total": 33
+      },
+      "character": {
+        "edits": 1,
+        "total": 200
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1
+        },
+        "value": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 1
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Before the next session [other]",
+          "predicted": "Before the next session [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Robin Vale [value]",
+          "predicted": "Robin Vale [label]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Next person [label]",
+          "predicted": "Next person [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Duty person: → Robin Vale"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Restocked items: → Brush tray"
+        }
+      ]
+    },
+    {
+      "id": "challenge-26",
+      "style": "stacked",
+      "scan": "low-resolution",
+      "success": true,
+      "latencyMs": 856,
+      "word": {
+        "edits": 0,
+        "total": 33
+      },
+      "character": {
+        "edits": 0,
+        "total": 204
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Before the next session [other]",
+          "predicted": "Before the next session [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Duty person [label]",
+          "predicted": "Duty person [header]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Duty person → Elm Street Group"
+        }
+      ]
+    },
+    {
+      "id": "challenge-27",
+      "style": "cards",
+      "scan": "clean",
+      "success": true,
+      "latencyMs": 859,
+      "word": {
+        "edits": 0,
+        "total": 35
+      },
+      "character": {
+        "edits": 0,
+        "total": 209
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 1
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Before the next session [other]",
+          "predicted": "Before the next session [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Cedar Wren [value]",
+          "predicted": "Cedar Wren [label]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Restocked items [label]",
+          "predicted": "Restocked items [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Fictional desk record   /   Copy 10-3 [other]",
+          "predicted": "Fictional desk record / Copy 10-3 [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Duty person → Cedar Wren"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Restocked items → Dry wipes"
+        }
+      ]
+    },
+    {
+      "id": "challenge-28",
+      "style": "rows",
+      "scan": "gradient",
+      "success": true,
+      "latencyMs": 1042,
+      "word": {
+        "edits": 0,
+        "total": 35
+      },
+      "character": {
+        "edits": 0,
+        "total": 217
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Keep this copy by the door [other]",
+          "predicted": "Keep this copy by the door [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Emergency contact [label]",
+          "predicted": "Emergency contact [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Return items: → Storage token"
+        }
+      ]
+    },
+    {
+      "id": "challenge-29",
+      "style": "stacked",
+      "scan": "mixed",
+      "success": true,
+      "latencyMs": 837,
+      "word": {
+        "edits": 0,
+        "total": 37
+      },
+      "character": {
+        "edits": 0,
+        "total": 213
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 0
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "allLinks": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Keep this copy by the door [other]",
+          "predicted": "Keep this copy by the door [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Emergency contact [label]",
+          "predicted": "Emergency contact [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Fictional desk record   /   Copy 11-2 [other]",
+          "predicted": "Fictional desk record / Copy 11-2 [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Emergency contact → Union Kite Room"
+        }
+      ]
+    },
+    {
+      "id": "challenge-30",
+      "style": "cards",
+      "scan": "skew",
+      "success": true,
+      "latencyMs": 844,
+      "word": {
+        "edits": 0,
+        "total": 38
+      },
+      "character": {
+        "edits": 0,
+        "total": 217
+      },
+      "entity": {
+        "header": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "label": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1
+        },
+        "value": {
+          "tp": 5,
+          "fp": 5,
+          "fn": 1
+        },
+        "other": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "acceptedLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "allLinks": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3
+      },
+      "failureCases": [
+        {
+          "issue": "wrong entity type",
+          "expected": "Winter Lee [value]",
+          "predicted": "Winter Lee [label]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Return items [label]",
+          "predicted": "Return items [value]"
+        },
+        {
+          "issue": "wrong entity type",
+          "expected": "Keep this copy by the door [other]",
+          "predicted": "Keep this copy by the door [value]"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Member → Winter Lee"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Return items → Brass key cover"
+        },
+        {
+          "issue": "missed accepted link",
+          "expected": "Return items → Storage token"
+        }
+      ]
+    }
+  ]
+}

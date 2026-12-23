@@ -1,0 +1,644 @@
+{
+  "dataset": {
+    "trainingDocuments": 96,
+    "developmentDocuments": 36,
+    "developmentFamilies": [
+      "Ceramics firing request",
+      "Community walking map",
+      "Radio equipment transfer",
+      "Seed archive intake"
+    ],
+    "synthetic": true,
+    "input": "Manually specified OCR-like regions; no browser OCR or challenge data"
+  },
+  "selection": "Maximize accepted relationship micro F1 with no more than two percentage points of precision loss versus frozen model. Prefer original on exact tie.",
+  "winner": "context=True,geometry=wide,C=1,accept=0.65",
+  "historical": {
+    "entities": {
+      "macro": {
+        "precision": 0.8949809191969471,
+        "recall": 0.8368540051679586,
+        "f1-score": 0.8494632511812332,
+        "support": 460.0
+      },
+      "microF1": 0.7978260869565217,
+      "byClass": {
+        "header": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36.0
+        },
+        "label": {
+          "precision": 0.9186991869918699,
+          "recall": 0.6277777777777778,
+          "f1-score": 0.7458745874587459,
+          "support": 180.0
+        },
+        "other": {
+          "precision": 1.0,
+          "recall": 0.7777777777777778,
+          "f1-score": 0.875,
+          "support": 72.0
+        },
+        "value": {
+          "precision": 0.6612244897959184,
+          "recall": 0.9418604651162791,
+          "f1-score": 0.7769784172661871,
+          "support": 172.0
+        }
+      },
+      "confusionMatrix": [
+        [
+          36,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          113,
+          0,
+          67
+        ],
+        [
+          0,
+          0,
+          56,
+          16
+        ],
+        [
+          0,
+          10,
+          0,
+          162
+        ]
+      ],
+      "labels": [
+        "header",
+        "label",
+        "other",
+        "value"
+      ],
+      "baselineMacroF1": 0.8189964567301226
+    },
+    "relationships": {
+      "proposed": {
+        "precision": 0.7948717948717948,
+        "recall": 0.5406976744186046,
+        "f1": 0.643598615916955,
+        "truePositive": 93,
+        "falsePositive": 24,
+        "falseNegative": 79
+      },
+      "accepted": {
+        "precision": 0.84375,
+        "recall": 0.47093023255813954,
+        "f1": 0.6044776119402986,
+        "truePositive": 81,
+        "falsePositive": 15,
+        "falseNegative": 91
+      },
+      "geometryBaseline": {
+        "precision": 0.6381578947368421,
+        "recall": 0.563953488372093,
+        "f1": 0.5987654320987654,
+        "truePositive": 97,
+        "falsePositive": 55,
+        "falseNegative": 75
+      }
+    },
+    "medianInferenceMs": 0.1755499979481101
+  },
+  "selected": {
+    "entities": {
+      "macro": {
+        "precision": 0.90819158725918,
+        "recall": 0.8694121447028424,
+        "f1-score": 0.8842527447710374,
+        "support": 460.0
+      },
+      "microF1": 0.85,
+      "byClass": {
+        "header": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36.0
+        },
+        "label": {
+          "precision": 0.8713450292397661,
+          "recall": 0.8277777777777777,
+          "f1-score": 0.8490028490028491,
+          "support": 180.0
+        },
+        "other": {
+          "precision": 1.0,
+          "recall": 0.7777777777777778,
+          "f1-score": 0.875,
+          "support": 72.0
+        },
+        "value": {
+          "precision": 0.7614213197969543,
+          "recall": 0.872093023255814,
+          "f1-score": 0.8130081300813008,
+          "support": 172.0
+        }
+      },
+      "confusionMatrix": [
+        [
+          36,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          149,
+          0,
+          31
+        ],
+        [
+          0,
+          0,
+          56,
+          16
+        ],
+        [
+          0,
+          22,
+          0,
+          150
+        ]
+      ],
+      "labels": [
+        "header",
+        "label",
+        "other",
+        "value"
+      ],
+      "baselineMacroF1": 0.8189964567301226
+    },
+    "relationships": {
+      "proposed": {
+        "precision": 0.8814814814814815,
+        "recall": 0.6918604651162791,
+        "f1": 0.7752442996742671,
+        "truePositive": 119,
+        "falsePositive": 16,
+        "falseNegative": 53
+      },
+      "accepted": {
+        "precision": 0.9047619047619048,
+        "recall": 0.6627906976744186,
+        "f1": 0.7651006711409396,
+        "truePositive": 114,
+        "falsePositive": 12,
+        "falseNegative": 58
+      },
+      "geometryBaseline": {
+        "precision": 0.6477272727272727,
+        "recall": 0.6627906976744186,
+        "f1": 0.6551724137931033,
+        "truePositive": 114,
+        "falsePositive": 62,
+        "falseNegative": 58
+      }
+    },
+    "medianInferenceMs": 0.1192499985336326
+  },
+  "trials": [
+    {
+      "model": "context=False,geometry=wide,C=0.1,accept=0.65",
+      "accepted": {
+        "precision": 0.9306930693069307,
+        "recall": 0.5465116279069767,
+        "f1": 0.6886446886446885,
+        "truePositive": 94,
+        "falsePositive": 7,
+        "falseNegative": 78
+      },
+      "entityMacroF1": 0.8602359663944428
+    },
+    {
+      "model": "context=False,geometry=wide,C=0.1,accept=0.75",
+      "accepted": {
+        "precision": 0.9574468085106383,
+        "recall": 0.5232558139534884,
+        "f1": 0.6766917293233082,
+        "truePositive": 90,
+        "falsePositive": 4,
+        "falseNegative": 82
+      },
+      "entityMacroF1": 0.8602359663944428
+    },
+    {
+      "model": "context=False,geometry=wide,C=0.1,accept=0.82",
+      "accepted": {
+        "precision": 0.9662921348314607,
+        "recall": 0.5,
+        "f1": 0.6590038314176245,
+        "truePositive": 86,
+        "falsePositive": 3,
+        "falseNegative": 86
+      },
+      "entityMacroF1": 0.8602359663944428
+    },
+    {
+      "model": "context=False,geometry=wide,C=0.1,accept=0.88",
+      "accepted": {
+        "precision": 0.975609756097561,
+        "recall": 0.46511627906976744,
+        "f1": 0.6299212598425197,
+        "truePositive": 80,
+        "falsePositive": 2,
+        "falseNegative": 92
+      },
+      "entityMacroF1": 0.8602359663944428
+    },
+    {
+      "model": "context=False,geometry=wide,C=1,accept=0.65",
+      "accepted": {
+        "precision": 0.9,
+        "recall": 0.5232558139534884,
+        "f1": 0.661764705882353,
+        "truePositive": 90,
+        "falsePositive": 10,
+        "falseNegative": 82
+      },
+      "entityMacroF1": 0.8494632511812332
+    },
+    {
+      "model": "context=False,geometry=wide,C=1,accept=0.75",
+      "accepted": {
+        "precision": 0.9175257731958762,
+        "recall": 0.5174418604651163,
+        "f1": 0.6617100371747212,
+        "truePositive": 89,
+        "falsePositive": 8,
+        "falseNegative": 83
+      },
+      "entityMacroF1": 0.8494632511812332
+    },
+    {
+      "model": "context=False,geometry=wide,C=1,accept=0.82",
+      "accepted": {
+        "precision": 0.9239130434782609,
+        "recall": 0.4941860465116279,
+        "f1": 0.6439393939393939,
+        "truePositive": 85,
+        "falsePositive": 7,
+        "falseNegative": 87
+      },
+      "entityMacroF1": 0.8494632511812332
+    },
+    {
+      "model": "context=False,geometry=wide,C=1,accept=0.88",
+      "accepted": {
+        "precision": 0.9310344827586207,
+        "recall": 0.47093023255813954,
+        "f1": 0.6254826254826255,
+        "truePositive": 81,
+        "falsePositive": 6,
+        "falseNegative": 91
+      },
+      "entityMacroF1": 0.8494632511812332
+    },
+    {
+      "model": "context=False,geometry=wide,C=10,accept=0.65",
+      "accepted": {
+        "precision": 0.8297872340425532,
+        "recall": 0.45348837209302323,
+        "f1": 0.5864661654135338,
+        "truePositive": 78,
+        "falsePositive": 16,
+        "falseNegative": 94
+      },
+      "entityMacroF1": 0.8264426687318126
+    },
+    {
+      "model": "context=False,geometry=wide,C=10,accept=0.75",
+      "accepted": {
+        "precision": 0.8505747126436781,
+        "recall": 0.43023255813953487,
+        "f1": 0.5714285714285714,
+        "truePositive": 74,
+        "falsePositive": 13,
+        "falseNegative": 98
+      },
+      "entityMacroF1": 0.8264426687318126
+    },
+    {
+      "model": "context=False,geometry=wide,C=10,accept=0.82",
+      "accepted": {
+        "precision": 0.8488372093023255,
+        "recall": 0.42441860465116277,
+        "f1": 0.565891472868217,
+        "truePositive": 73,
+        "falsePositive": 13,
+        "falseNegative": 99
+      },
+      "entityMacroF1": 0.8264426687318126
+    },
+    {
+      "model": "context=False,geometry=wide,C=10,accept=0.88",
+      "accepted": {
+        "precision": 0.92,
+        "recall": 0.4011627906976744,
+        "f1": 0.5587044534412956,
+        "truePositive": 69,
+        "falsePositive": 6,
+        "falseNegative": 103
+      },
+      "entityMacroF1": 0.8264426687318126
+    },
+    {
+      "model": "context=True,geometry=historical,C=0.1,accept=0.65",
+      "accepted": {
+        "precision": 0.8378378378378378,
+        "recall": 0.5406976744186046,
+        "f1": 0.657243816254417,
+        "truePositive": 93,
+        "falsePositive": 18,
+        "falseNegative": 79
+      },
+      "entityMacroF1": 0.881509772389906
+    },
+    {
+      "model": "context=True,geometry=historical,C=0.1,accept=0.75",
+      "accepted": {
+        "precision": 0.8640776699029126,
+        "recall": 0.5174418604651163,
+        "f1": 0.6472727272727272,
+        "truePositive": 89,
+        "falsePositive": 14,
+        "falseNegative": 83
+      },
+      "entityMacroF1": 0.881509772389906
+    },
+    {
+      "model": "context=True,geometry=historical,C=0.1,accept=0.82",
+      "accepted": {
+        "precision": 0.8865979381443299,
+        "recall": 0.5,
+        "f1": 0.6394052044609665,
+        "truePositive": 86,
+        "falsePositive": 11,
+        "falseNegative": 86
+      },
+      "entityMacroF1": 0.881509772389906
+    },
+    {
+      "model": "context=True,geometry=historical,C=0.1,accept=0.88",
+      "accepted": {
+        "precision": 0.9,
+        "recall": 0.47093023255813954,
+        "f1": 0.6183206106870229,
+        "truePositive": 81,
+        "falsePositive": 9,
+        "falseNegative": 91
+      },
+      "entityMacroF1": 0.881509772389906
+    },
+    {
+      "model": "context=True,geometry=historical,C=1,accept=0.65",
+      "accepted": {
+        "precision": 0.8103448275862069,
+        "recall": 0.5465116279069767,
+        "f1": 0.6527777777777777,
+        "truePositive": 94,
+        "falsePositive": 22,
+        "falseNegative": 78
+      },
+      "entityMacroF1": 0.8842527447710374
+    },
+    {
+      "model": "context=True,geometry=historical,C=1,accept=0.75",
+      "accepted": {
+        "precision": 0.8446601941747572,
+        "recall": 0.5058139534883721,
+        "f1": 0.6327272727272727,
+        "truePositive": 87,
+        "falsePositive": 16,
+        "falseNegative": 85
+      },
+      "entityMacroF1": 0.8842527447710374
+    },
+    {
+      "model": "context=True,geometry=historical,C=1,accept=0.82",
+      "accepted": {
+        "precision": 0.8556701030927835,
+        "recall": 0.48255813953488375,
+        "f1": 0.6171003717472119,
+        "truePositive": 83,
+        "falsePositive": 14,
+        "falseNegative": 89
+      },
+      "entityMacroF1": 0.8842527447710374
+    },
+    {
+      "model": "context=True,geometry=historical,C=1,accept=0.88",
+      "accepted": {
+        "precision": 0.8888888888888888,
+        "recall": 0.46511627906976744,
+        "f1": 0.6106870229007634,
+        "truePositive": 80,
+        "falsePositive": 10,
+        "falseNegative": 92
+      },
+      "entityMacroF1": 0.8842527447710374
+    },
+    {
+      "model": "context=True,geometry=historical,C=10,accept=0.65",
+      "accepted": {
+        "precision": 0.8247422680412371,
+        "recall": 0.46511627906976744,
+        "f1": 0.5947955390334573,
+        "truePositive": 80,
+        "falsePositive": 17,
+        "falseNegative": 92
+      },
+      "entityMacroF1": 0.8612641581228608
+    },
+    {
+      "model": "context=True,geometry=historical,C=10,accept=0.75",
+      "accepted": {
+        "precision": 0.8369565217391305,
+        "recall": 0.4476744186046512,
+        "f1": 0.5833333333333334,
+        "truePositive": 77,
+        "falsePositive": 15,
+        "falseNegative": 95
+      },
+      "entityMacroF1": 0.8612641581228608
+    },
+    {
+      "model": "context=True,geometry=historical,C=10,accept=0.82",
+      "accepted": {
+        "precision": 0.8409090909090909,
+        "recall": 0.43023255813953487,
+        "f1": 0.5692307692307692,
+        "truePositive": 74,
+        "falsePositive": 14,
+        "falseNegative": 98
+      },
+      "entityMacroF1": 0.8612641581228608
+    },
+    {
+      "model": "context=True,geometry=historical,C=10,accept=0.88",
+      "accepted": {
+        "precision": 0.8554216867469879,
+        "recall": 0.4127906976744186,
+        "f1": 0.5568627450980391,
+        "truePositive": 71,
+        "falsePositive": 12,
+        "falseNegative": 101
+      },
+      "entityMacroF1": 0.8612641581228608
+    },
+    {
+      "model": "context=True,geometry=wide,C=0.1,accept=0.65",
+      "accepted": {
+        "precision": 0.9180327868852459,
+        "recall": 0.6511627906976745,
+        "f1": 0.761904761904762,
+        "truePositive": 112,
+        "falsePositive": 10,
+        "falseNegative": 60
+      },
+      "entityMacroF1": 0.881509772389906
+    },
+    {
+      "model": "context=True,geometry=wide,C=0.1,accept=0.75",
+      "accepted": {
+        "precision": 0.9454545454545454,
+        "recall": 0.6046511627906976,
+        "f1": 0.7375886524822693,
+        "truePositive": 104,
+        "falsePositive": 6,
+        "falseNegative": 68
+      },
+      "entityMacroF1": 0.881509772389906
+    },
+    {
+      "model": "context=True,geometry=wide,C=0.1,accept=0.82",
+      "accepted": {
+        "precision": 0.9603960396039604,
+        "recall": 0.563953488372093,
+        "f1": 0.7106227106227105,
+        "truePositive": 97,
+        "falsePositive": 4,
+        "falseNegative": 75
+      },
+      "entityMacroF1": 0.881509772389906
+    },
+    {
+      "model": "context=True,geometry=wide,C=0.1,accept=0.88",
+      "accepted": {
+        "precision": 0.96875,
+        "recall": 0.5406976744186046,
+        "f1": 0.6940298507462686,
+        "truePositive": 93,
+        "falsePositive": 3,
+        "falseNegative": 79
+      },
+      "entityMacroF1": 0.881509772389906
+    },
+    {
+      "model": "context=True,geometry=wide,C=1,accept=0.65",
+      "accepted": {
+        "precision": 0.9047619047619048,
+        "recall": 0.6627906976744186,
+        "f1": 0.7651006711409396,
+        "truePositive": 114,
+        "falsePositive": 12,
+        "falseNegative": 58
+      },
+      "entityMacroF1": 0.8842527447710374
+    },
+    {
+      "model": "context=True,geometry=wide,C=1,accept=0.75",
+      "accepted": {
+        "precision": 0.9137931034482759,
+        "recall": 0.6162790697674418,
+        "f1": 0.736111111111111,
+        "truePositive": 106,
+        "falsePositive": 10,
+        "falseNegative": 66
+      },
+      "entityMacroF1": 0.8842527447710374
+    },
+    {
+      "model": "context=True,geometry=wide,C=1,accept=0.82",
+      "accepted": {
+        "precision": 0.9272727272727272,
+        "recall": 0.5930232558139535,
+        "f1": 0.7234042553191489,
+        "truePositive": 102,
+        "falsePositive": 8,
+        "falseNegative": 70
+      },
+      "entityMacroF1": 0.8842527447710374
+    },
+    {
+      "model": "context=True,geometry=wide,C=1,accept=0.88",
+      "accepted": {
+        "precision": 0.9207920792079208,
+        "recall": 0.5406976744186046,
+        "f1": 0.6813186813186813,
+        "truePositive": 93,
+        "falsePositive": 8,
+        "falseNegative": 79
+      },
+      "entityMacroF1": 0.8842527447710374
+    },
+    {
+      "model": "context=True,geometry=wide,C=10,accept=0.65",
+      "accepted": {
+        "precision": 0.8559322033898306,
+        "recall": 0.5872093023255814,
+        "f1": 0.6965517241379311,
+        "truePositive": 101,
+        "falsePositive": 17,
+        "falseNegative": 71
+      },
+      "entityMacroF1": 0.8612641581228608
+    },
+    {
+      "model": "context=True,geometry=wide,C=10,accept=0.75",
+      "accepted": {
+        "precision": 0.8660714285714286,
+        "recall": 0.563953488372093,
+        "f1": 0.6830985915492959,
+        "truePositive": 97,
+        "falsePositive": 15,
+        "falseNegative": 75
+      },
+      "entityMacroF1": 0.8612641581228608
+    },
+    {
+      "model": "context=True,geometry=wide,C=10,accept=0.82",
+      "accepted": {
+        "precision": 0.8737864077669902,
+        "recall": 0.5232558139534884,
+        "f1": 0.6545454545454544,
+        "truePositive": 90,
+        "falsePositive": 13,
+        "falseNegative": 82
+      },
+      "entityMacroF1": 0.8612641581228608
+    },
+    {
+      "model": "context=True,geometry=wide,C=10,accept=0.88",
+      "accepted": {
+        "precision": 0.875,
+        "recall": 0.4883720930232558,
+        "f1": 0.6268656716417911,
+        "truePositive": 84,
+        "falsePositive": 12,
+        "falseNegative": 88
+      },
+      "entityMacroF1": 0.8612641581228608
+    }
+  ]
+}

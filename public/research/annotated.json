@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "dataset": {
+    "name": "PaperPath synthetic forms",
+    "synthetic": true,
+    "counts": {
+      "train": 96,
+      "validation": 32,
+      "test": 32
+    },
+    "families": {
+      "train": [
+        "Activity enrollment",
+        "Equipment intake",
+        "Garden plot record",
+        "Studio booking",
+        "Trail survey",
+        "Workshop registration"
+      ],
+      "validation": [
+        "Archive handling sheet",
+        "Tool library checkout"
+      ],
+      "test": [
+        "Community repair intake",
+        "Exhibit preparation docket"
+      ]
+    },
+    "duplicateTranscripts": 0,
+    "evaluation": "Annotated text and boxes, without OCR"
+  },
+  "entities": {
+    "precision": 0.9346080813157969,
+    "recall": 0.9331504875886525,
+    "f1": 0.9327900121380268,
+    "byClass": {
+      "header": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "label": {
+        "precision": 0.9075144508670521,
+        "recall": 0.8177083333333334,
+        "f1-score": 0.8602739726027397,
+        "support": 192.0
+      },
+      "other": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 74.0
+      },
+      "value": {
+        "precision": 0.8309178743961353,
+        "recall": 0.9148936170212766,
+        "f1-score": 0.8708860759493671,
+        "support": 188.0
+      }
+    },
+    "confusionMatrix": [
+      [
+        32,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        157,
+        0,
+        35
+      ],
+      [
+        0,
+        0,
+        74,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        172
+      ]
+    ],
+    "labels": [
+      "header",
+      "label",
+      "other",
+      "value"
+    ],
+    "baselineF1": 0.897192150628991
+  },
+  "relationships": {
+    "model": {
+      "precision": 0.9571428571428572,
+      "recall": 0.7127659574468085,
+      "f1": 0.8170731707317074,
+      "truePositive": 134,
+      "falsePositive": 6,
+      "falseNegative": 54
+    },
+    "baseline": {
+      "precision": 0.7861271676300579,
+      "recall": 0.723404255319149,
+      "f1": 0.7534626038781165,
+      "truePositive": 136,
+      "falsePositive": 37,
+      "falseNegative": 52
+    }
+  },
+  "abstention": {
+    "entity": [
+      {
+        "threshold": 0.6,
+        "coverage": 0.9238683127572016,
+        "acceptedAccuracy": 0.933184855233853
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.7983539094650206,
+        "acceptedAccuracy": 0.9819587628865979
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.7407407407407407,
+        "acceptedAccuracy": 0.9972222222222222
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.7098765432098766,
+        "acceptedAccuracy": 1.0
+      }
+    ],
+    "relationship": [
+      {
+        "threshold": 0.6,
+        "coverage": 0.8857142857142857,
+        "acceptedAccuracy": 0.9758064516129032
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.8857142857142857,
+        "acceptedAccuracy": 0.9758064516129032
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.75,
+        "acceptedAccuracy": 0.9904761904761905
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.5714285714285714,
+        "acceptedAccuracy": 1.0
+      }
+    ]
+  },
+  "latency": {
+    "medianMs": 0.5012000037822872,
+    "p95Ms": 0.5898299998079892,
+    "scope": "Python annotated entities to predictions, excluding raster and OCR"
+  },
+  "failureCount": 111,
+  "failures": [
+    {
+      "task": "Entity",
+      "document": "f08-d000",
+      "text": "Old Mill",
+      "expected": "value",
+      "predicted": "label"
+    },
+    {
+      "task": "Entity",
+      "document": "f08-d000",
+      "text": "Item type",
+      "expected": "label",
+      "predicted": "value"
+    },
+    {
+      "task": "Relationship",
+      "document": "f08-d000",
+      "text": "Item type / 35 units",
+      "expected": "linked",
+      "predicted": "unlinked"
+    },
+    {
+      "task": "Relationship",
+      "document": "f08-d000",
+      "text": "Ticket / Orchard",
+      "expected": "linked",
+      "predicted": "unlinked"
+    },
+    {
+      "task": "Relationship",
+      "document": "f08-d000",
+      "text": "Ticket / Old Mill",
+      "expected": "linked",
+      "predicted": "unlinked"
+    },
+    {
+      "task": "Entity",
+      "document": "f08-d001",
+      "text": "Station",
+      "expected": "label",
+      "predicted": "value"
+    },
+    {
+      "task": "Entity",
+      "document": "f08-d001",
+      "text": "Visit window",
+      "expected": "label",
+      "predicted": "value"
+    },
+    {
+      "task": "Relationship",
+      "document": "f08-d001",
+      "text": "Visit window / Willow wing",
+      "expected": "linked",
+      "predicted": "unlinked"
+    },
+    {
+      "task": "Relationship",
+      "document": "f08-d001",
+      "text": "Station / 14 min",
+      "expected": "linked",
+      "predicted": "unlinked"
+    },
+    {
+      "task": "Entity",
+      "document": "f08-d002",
+      "text": "Old Mill",
+      "expected": "value",
+      "predicted": "label"
+    },
+    {
+      "task": "Entity",
+      "document": "f08-d002",
+      "text": "Item type",
+      "expected": "label",
+      "predicted": "value"
+    },
+    {
+      "task": "Entity",
+      "document": "f08-d002",
+      "text": "Visit window",
+      "expected": "label",
+      "predicted": "value"
+    }
+  ],
+  "selection": {
+    "entity": [
+      {
+        "c": 0.1,
+        "validationF1": 0.9430896007913123
+      },
+      {
+        "c": 1,
+        "validationF1": 0.9486838551513515
+      },
+      {
+        "c": 10,
+        "validationF1": 0.942002442002442
+      }
+    ],
+    "relationship": [
+      {
+        "c": 0.1,
+        "threshold": 0.45,
+        "validationF1": 0.8294117647058823
+      },
+      {
+        "c": 0.1,
+        "threshold": 0.6,
+        "validationF1": 0.8203592814371258
+      },
+      {
+        "c": 0.1,
+        "threshold": 0.75,
+        "validationF1": 0.8246153846153846
+      },
+      {
+        "c": 0.1,
+        "threshold": 0.9,
+        "validationF1": 0.6523297491039427
+      },
+      {
+        "c": 1,
+        "threshold": 0.45,
+        "validationF1": 0.831858407079646
+      },
+      {
+        "c": 1,
+        "threshold": 0.6,
+        "validationF1": 0.8273809523809523
+      },
+      {
+        "c": 1,
+        "threshold": 0.75,
+        "validationF1": 0.8303030303030303
+      },
+      {
+        "c": 1,
+        "threshold": 0.9,
+        "validationF1": 0.7677419354838709
+      },
+      {
+        "c": 10,
+        "threshold": 0.45,
+        "validationF1": 0.831858407079646
+      },
+      {
+        "c": 10,
+        "threshold": 0.6,
+        "validationF1": 0.8273809523809523
+      },
+      {
+        "c": 10,
+        "threshold": 0.75,
+        "validationF1": 0.8313253012048193
+      },
+      {
+        "c": 10,
+        "threshold": 0.9,
+        "validationF1": 0.7717041800643086
+      }
+    ],
+    "selectedEntityC": 1,
+    "selectedRelationshipC": 1,
+    "threshold": 0.45,
+    "oofFolds": 4,
+    "scikitLearnVersion": "1.7.2"
+  }
+}
